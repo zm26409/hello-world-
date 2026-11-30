@@ -1,6 +1,6 @@
 function imgchange1(){
-  document.getElementByld('logo').src='./image/球ちゃん.jpg';
-  document.getElementByld('logo').alt='球ちゃん';
+  document.getElementByld('logo').src='./;
+  document.getElementByld('logo').alt=';
 }
 function imgback1(){
   document.betElementByld('logo').src='./image/球.jpg';
