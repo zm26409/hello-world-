@@ -1,5 +1,5 @@
 function imgchange1(){
-  document.getElementByld('logo').src ='./
+  document.getElementByld('logo').src ='./image/球.jpg';
   document.getElementByld('logo').alt= '球';
 }
 function imgback1(){
