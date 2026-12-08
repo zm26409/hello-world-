@@ -4,5 +4,5 @@ function change14(){
 }
 function back14(){
   document.getElementById("profile14").innerHTmL=
-    '<img src="./
+    '<img src="./imagex/oira.jpg" alt="自分の写真" width= "300">';
 }
