@@ -1,8 +1,9 @@
-var cnt = 0;
-var str = "一文字ずつ表示します。";
+function hyoji(){
+  var str = "一文字ずつ表示します。";
+var cnt = document.timer.moji.value.lenght;}
 
 if (cnt <11 ){
-  document.timer.moji.value = str.substr(0,cnt+1);cnt++;}
-else　{document.timer.moji.value ="";cnt = 0;}
+  document.timer.moji.value = str.substr(0,cnt+1);}
+else　{document.timer.moji.value ="";}}
 function startfnc(){
   setlnterval("hyoji()".1000);}
