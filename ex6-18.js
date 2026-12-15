@@ -1,6 +1,6 @@
 function imgchange(){
-  document.getElementById("logo").src = "/images/tamatyan.jpg";
-    setTimeout(function) {
-    document.getElementById("logo").src ="/image/球.jpg";
+  document.getElementById("gazo18").src = "/images/tamatyan.jpg";
+    setTimeout(function(){
+    document.getElementById("gazo18").src ="/image/球.jpg";
     }, 3000);
 }
