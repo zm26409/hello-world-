@@ -1,7 +1,8 @@
-function calc(){
-  let h = document.getElementById("height").value;
-  let w = document.getElementById("weight").value;
-  let bmi = w /(h・100 * h / 100);
-  document.getElementById("bmi").innerHTML =
-    "BMIは " + bmi.toFixed(1) + " です ";
+function bmi(){
+  let height = document.getElementById("height").value;
+  let weight = document.getElementById("weight").value;
+  height = height / 100;
+  let result = weight /(height * height);
+  document.getElementById("result").innerHTML =
+    "BMIは " + result.toFixed(1) + " です ";
 }
